@@ -254,6 +254,11 @@
       "slug": "pharmacy-distributor-billing-software",
       "date": "2026-11-30",
       "updated": "2026-11-30"
+    },
+    {
+      "slug": "pharmacy-dead-stock-slow-moving",
+      "date": "2026-12-01",
+      "updated": "2026-12-01"
     }
   ]
 }
