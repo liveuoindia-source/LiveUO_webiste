@@ -259,6 +259,11 @@
       "slug": "pharmacy-dead-stock-slow-moving",
       "date": "2026-12-01",
       "updated": "2026-12-01"
+    },
+    {
+      "slug": "gst-composition-scheme-billing",
+      "date": "2026-12-03",
+      "updated": "2026-12-03"
     }
   ]
 }
