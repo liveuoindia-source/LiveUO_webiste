@@ -293,7 +293,7 @@ function render() {
     `<a class="btn btn-ghost" style="border-color:#ffffff55;color:#fff" href="/contact/">Contact our team</a>` +
     `</div></div>` +
     `<div class="cta-contact"><div>EMAIL<strong>info@liveuo.com</strong></div>` +
-    `<div>PHONE<strong><a href="tel:+918050718269">+91 80507 18269</a></strong></div>` +
+    `<div>PHONE<strong><a href="tel:+918050718269">+91 80507 18269</a><br/><a href="tel:+916381514803">Deepak Rawal: +91 63815 14803</a></strong></div>` +
     `<div>OFFICE<strong>${OFFICE}</strong></div></div></div></div></section>\n`;
 
   const tail = `\n<script src="${versioned("/assets/digital-marketing.js")}" defer></script>\n` + chrome.scripts + `\n</body>\n</html>\n`;

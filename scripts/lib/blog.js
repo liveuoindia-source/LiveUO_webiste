@@ -472,7 +472,7 @@ function renderIndex(live) {
     "<h2>Talk to us about your business.</h2>" +
     '<a class="btn btn-light" style="margin-top:10px" href="/contact/">Book a free demo</a></div>' +
     '<div class="cta-contact"><div>EMAIL<strong>info@liveuo.com</strong></div>' +
-    '<div>PHONE<strong><a href="tel:+918050718269">+91 80507 18269</a></strong></div>' +
+    '<div>PHONE<strong><a href="tel:+918050718269">+91 80507 18269</a><br/><a href="tel:+916381514803">Deepak Rawal: +91 63815 14803</a></strong></div>' +
     // NAP must match the PostalAddress in the homepage JSON-LD, the visible
     // address on /contact/, and the Google Business Profile listing. Unlike the
     // nav and footer above, this block is not lifted from a live page, so it

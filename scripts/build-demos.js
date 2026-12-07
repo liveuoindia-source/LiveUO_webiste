@@ -303,7 +303,7 @@ function render({ page, groups, order }) {
     `<h2>Want to see it on your own data?</h2>` +
     `<a class="btn btn-light" style="margin-top:10px" href="/contact/">Book a live demo</a></div>` +
     `<div class="cta-contact"><div>EMAIL<strong>info@liveuo.com</strong></div>` +
-    `<div>PHONE<strong><a href="tel:+918050718269">+91 80507 18269</a></strong></div>` +
+    `<div>PHONE<strong><a href="tel:+918050718269">+91 80507 18269</a><br/><a href="tel:+916381514803">Deepak Rawal: +91 63815 14803</a></strong></div>` +
     `<div>OFFICE<strong>${OFFICE}</strong></div></div></div></div></section>`;
 
   const tail =
