@@ -294,6 +294,11 @@
       "slug": "pharmacy-scheme-free-quantity-accounting",
       "date": "2026-12-09",
       "updated": "2026-12-09"
+    },
+    {
+      "slug": "gst-invoice-numbering-rules",
+      "date": "2026-12-10",
+      "updated": "2026-12-10"
     }
   ]
 }
