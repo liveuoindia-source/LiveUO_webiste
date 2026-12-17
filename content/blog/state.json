@@ -324,6 +324,11 @@
       "slug": "centralised-purchasing-pharmacy-chain",
       "date": "2026-12-16",
       "updated": "2026-12-16"
+    },
+    {
+      "slug": "pharmacy-user-roles-permissions",
+      "date": "2026-12-17",
+      "updated": "2026-12-17"
     }
   ]
 }
