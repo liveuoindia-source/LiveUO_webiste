@@ -359,6 +359,11 @@
       "slug": "pharmacy-chain-price-master-control",
       "date": "2026-12-23",
       "updated": "2026-12-23"
+    },
+    {
+      "slug": "pharmacy-seasonal-demand-planning",
+      "date": "2026-12-24",
+      "updated": "2026-12-24"
     }
   ]
 }
