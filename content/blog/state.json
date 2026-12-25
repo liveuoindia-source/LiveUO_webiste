@@ -364,6 +364,11 @@
       "slug": "pharmacy-seasonal-demand-planning",
       "date": "2026-12-24",
       "updated": "2026-12-24"
+    },
+    {
+      "slug": "quotation-to-invoice-workflow",
+      "date": "2026-12-25",
+      "updated": "2026-12-25"
     }
   ]
 }
