@@ -369,6 +369,11 @@
       "slug": "quotation-to-invoice-workflow",
       "date": "2026-12-25",
       "updated": "2026-12-25"
+    },
+    {
+      "slug": "inventory-sync-store-and-marketplaces",
+      "date": "2026-12-26",
+      "updated": "2026-12-26"
     }
   ]
 }
