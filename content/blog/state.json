@@ -394,6 +394,11 @@
       "slug": "consolidated-reporting-pharmacy-chain",
       "date": "2026-12-30",
       "updated": "2026-12-30"
+    },
+    {
+      "slug": "pharmacy-cold-chain-storage-records",
+      "date": "2026-12-31",
+      "updated": "2026-12-31"
     }
   ]
 }
