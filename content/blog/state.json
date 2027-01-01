@@ -399,6 +399,11 @@
       "slug": "pharmacy-cold-chain-storage-records",
       "date": "2026-12-31",
       "updated": "2026-12-31"
+    },
+    {
+      "slug": "payment-reminders-receivables",
+      "date": "2027-01-01",
+      "updated": "2027-01-01"
     }
   ]
 }
