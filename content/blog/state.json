@@ -404,6 +404,11 @@
       "slug": "payment-reminders-receivables",
       "date": "2027-01-01",
       "updated": "2027-01-01"
+    },
+    {
+      "slug": "shipping-partners-ecommerce-india",
+      "date": "2027-01-02",
+      "updated": "2027-01-02"
     }
   ]
 }
